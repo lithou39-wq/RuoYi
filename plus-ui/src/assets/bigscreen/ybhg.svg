@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="170px" height="44px" viewBox="0 0 170 44" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ybhg</title>
+    <defs>
+        <linearGradient x1="100%" y1="50%" x2="0%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#3B71F1" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#3B71F1" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="98.2408217%" y1="50%" x2="0%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#2470FA" offset="0%"></stop>
+            <stop stop-color="#2470FA" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-3" cx="16" cy="16" r="16"></circle>
+        <filter x="-7.8%" y="-7.8%" width="115.6%" height="115.6%" filterUnits="objectBoundingBox" id="filter-4">
+            <feGaussianBlur stdDeviation="2.5" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="0" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.145098039   0 0 0 0 0.62745098   0 0 0 0 1  0 0 0 0.826240166 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="39.5515448%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#0094FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="安监一张图" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="安监大屏" transform="translate(-337, -178)">
+            <g id="企业统计备份-2" transform="translate(19, 67)">
+                <g id="ybhg" transform="translate(318, 111)">
+                    <path d="M148,0.5 C153.937061,0.5 159.312061,2.90646947 163.202796,6.7972042 C167.093531,10.6879389 169.5,16.0629389 169.5,22 C169.5,27.9370611 167.093531,33.3120611 163.202796,37.2027958 C159.312061,41.0935305 153.937061,43.5 148,43.5 L0.5,43.5 L0.5,0.5 L148,0.5 Z" id="矩形" stroke="url(#linearGradient-2)" fill="url(#linearGradient-1)" transform="translate(85, 22) scale(-1, 1) translate(-85, -22)"></path>
+                    <g id="ybhg备份-2" transform="translate(6, 6)">
+                        <g id="椭圆形">
+                            <use fill-opacity="0.4" fill="#001B5A" fill-rule="evenodd" xlink:href="#path-3"></use>
+                            <use fill="black" fill-opacity="1" filter="url(#filter-4)" xlink:href="#path-3"></use>
+                        </g>
+                        <g id="icon备份-2" transform="translate(6, 6)" fill-rule="nonzero">
+                            <rect id="矩形" fill="#000000" opacity="0" x="0" y="0" width="20" height="20"></rect>
+                            <path d="M15.5309495,16.7486314 L4.46950158,16.7486314 C3.11494407,16.7486314 2.60730738,15.8179373 3.32646547,14.6740952 L8.15665577,7.06030682 L8.15665577,3.22935912 L7.54155126,3.22935912 C7.20650196,3.22935912 6.9273113,2.9509744 6.9273113,2.61423996 C6.9273113,2.27835541 7.20650196,2 7.54155126,2 L12.4580499,2 C12.7939344,2 13.0722752,2.27837007 13.0722752,2.61423996 C13.0722752,2.95095974 12.7939344,3.22935912 12.4580499,3.22935912 L11.8437806,3.22935912 L11.8437806,7.06030682 L16.673121,14.6740952 C17.3931437,15.8179373 16.8846717,16.7486314 15.5309495,16.7486314 L15.5309495,16.7486314 Z M6.58212187,11.8329973 L13.4191937,11.8329973 L10.8065272,7.71433067 L10.6144948,7.41654489 L10.6144948,7.06118602 L10.6144948,3.23019436 L9.38598557,3.23019436 L9.38598557,7.06118602 L9.38598557,7.41654489 L9.19308861,7.71433067 L6.58212187,11.8329973 L6.58212187,11.8329973 Z" id="形状备份-3" fill="url(#linearGradient-5)"></path>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

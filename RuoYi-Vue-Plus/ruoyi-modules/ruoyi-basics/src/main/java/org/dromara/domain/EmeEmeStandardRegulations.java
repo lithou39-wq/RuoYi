@@ -1,0 +1,108 @@
+package org.dromara.domain;
+
+import org.dromara.common.tenant.core.TenantEntity;
+import com.baomidou.mybatisplus.annotation.*;
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+import java.util.Date;
+import com.fasterxml.jackson.annotation.JsonFormat;
+
+import java.io.Serial;
+
+/**
+ * 规章制度对象 eme_eme_standard_regulations
+ *
+ * @author Lion Li
+ * @date 2026-04-26
+ */
+@Data
+@EqualsAndHashCode(callSuper = true)
+@TableName("eme_eme_standard_regulations")
+public class EmeEmeStandardRegulations extends TenantEntity {
+    /**
+     * 外部第三方系统的关联ID (OpenAPI 专用防重锚点)
+     */
+    private String externalId;
+
+    @Serial
+    private static final long serialVersionUID = 1L;
+
+    /**
+     * 主键
+     */
+    @TableId(value = "id")
+    private Long id;
+
+    /**
+     * 规章制度名称
+     */
+    private String name;
+
+    /**
+     * 规章制度编号
+     */
+    private String no;
+
+    /**
+     * 发布部门
+     */
+    private String publishDepartment;
+
+    /**
+     * 发布日期
+     */
+    private Date publishDate;
+
+    /**
+     * 启用日期
+     */
+    private Date executeDate;
+
+    /**
+     * 现行法规 0:即将施行 1:现行 2:废除
+     */
+    private Long currentLaw;
+
+    /**
+     * 备注
+     */
+    private String remark;
+
+    /**
+     * 正文
+     */
+    private String content;
+
+    /**
+     * 评审人
+     */
+    private String checkPerson;
+
+    /**
+     * 评审意见
+     */
+    private String comment;
+
+    /**
+     * 评审日期
+     */
+    private Date checkDate;
+
+    /**
+     * 法律文件
+     */
+    private String file;
+
+    /**
+     * 部门id
+     */
+    private Long deptId;
+
+    /**
+     * 删除标志
+     */
+    @TableLogic
+    private Long delFlag;
+
+
+}

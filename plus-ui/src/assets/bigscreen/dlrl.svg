@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="170px" height="44px" viewBox="0 0 170 44" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>yyhg</title>
+    <defs>
+        <linearGradient x1="100%" y1="50%" x2="0%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#3B71F1" stop-opacity="0.4" offset="0%"></stop>
+            <stop stop-color="#3B71F1" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="98.2408217%" y1="50%" x2="0%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#2470FA" offset="0%"></stop>
+            <stop stop-color="#2470FA" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-3" cx="16" cy="16" r="16"></circle>
+        <filter x="-7.8%" y="-7.8%" width="115.6%" height="115.6%" filterUnits="objectBoundingBox" id="filter-4">
+            <feGaussianBlur stdDeviation="2.5" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="0" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.145098039   0 0 0 0 0.62745098   0 0 0 0 1  0 0 0 0.826240166 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="39.5515448%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#0094FF" offset="100%"></stop>
+        </linearGradient>
+        <path d="M9.34167326,11.1182254 L6.71480953,15.4792069 L9.14459592,15.4757125 L7.99685066,19.2307692 L8.01346458,19.2307692 L12.7141933,14.2170382 L10.7073698,14.2121461 L11.863422,11.1196231 L9.34167326,11.1182254 Z M16.2738331,2 L3.7254747,2 L3.65625,2.00349435 C3.35166138,2.03005162 3,2.23202656 3,2.58006643 L3,9.10616351 C3,9.48006176 3.40704114,9.68622998 3.7254747,9.68622998 L16.2738331,9.68622998 L16.3430577,9.68273559 C16.6490308,9.65478059 17,9.45350452 17,9.10616351 L17,2.58006643 L16.9930775,2.50249128 C16.9418512,2.17681543 16.570807,2 16.2738331,2 L16.2738331,2 Z M15.7103441,6.67267989 L15.7103441,8.53378468 L4.28965585,8.53378468 L4.28965585,6.67267989 L15.7103441,6.67267989 Z M14.3839992,3.15244526 L14.3839992,5.57125251 L12.4851661,5.57125251 L12.4851661,3.15314416 L14.3846914,3.15314416 L14.3839992,3.15244526 Z M12.0940467,3.15244526 L12.0940467,5.57125251 L10.1952136,5.57125251 L10.1952136,3.15314416 L12.0940467,3.15314416 L12.0940467,3.15244526 Z M9.80478639,3.15244526 L9.80478639,5.57125251 L7.90595334,5.57125251 L7.90595334,3.15314416 L9.80478639,3.15314416 L9.80478639,3.15244526 Z M7.51552612,3.15244526 L7.51552612,5.57125251 L5.6160008,5.57125251 L5.6160008,3.15314416 L7.51552612,3.15314416 L7.51552612,3.15244526 Z" id="path-6"></path>
+        <filter x="-64.3%" y="-52.2%" width="228.6%" height="204.5%" filterUnits="objectBoundingBox" id="filter-7">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="3" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.145098039   0 0 0 0 0.62745098   0 0 0 0 1  0 0 0 0.6 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="安监一张图" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="安监大屏" transform="translate(-337, -122)">
+            <g id="企业统计备份-2" transform="translate(19, 67)">
+                <g id="yyhg" transform="translate(318, 55)">
+                    <path d="M148,0.5 C153.937061,0.5 159.312061,2.90646947 163.202796,6.7972042 C167.093531,10.6879389 169.5,16.0629389 169.5,22 C169.5,27.9370611 167.093531,33.3120611 163.202796,37.2027958 C159.312061,41.0935305 153.937061,43.5 148,43.5 L0.5,43.5 L0.5,0.5 L148,0.5 Z" id="矩形" stroke="url(#linearGradient-2)" fill="url(#linearGradient-1)" transform="translate(85, 22) scale(-1, 1) translate(-85, -22)"></path>
+                    <g id="dlrl备份-2" transform="translate(6, 6)">
+                        <g id="椭圆形">
+                            <use fill-opacity="0.4" fill="#001B5A" fill-rule="evenodd" xlink:href="#path-3"></use>
+                            <use fill="black" fill-opacity="1" filter="url(#filter-4)" xlink:href="#path-3"></use>
+                        </g>
+                        <g id="icon备份-2" transform="translate(6, 6)" fill-rule="nonzero">
+                            <rect id="矩形" fill="#000000" opacity="0" x="0" y="0" width="20" height="20"></rect>
+                            <g id="形状备份-3">
+                                <use fill="black" fill-opacity="1" filter="url(#filter-7)" xlink:href="#path-6"></use>
+                                <use fill="url(#linearGradient-5)" xlink:href="#path-6"></use>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

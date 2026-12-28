@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE base.mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-base.mapper.dtd">
+<base.mapper namespace="org.dromara.system.base.mapper.SysUserRoleMapper">
+
+</base.mapper>

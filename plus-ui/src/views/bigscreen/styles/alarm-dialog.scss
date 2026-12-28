@@ -1,0 +1,370 @@
+/* 🔮 UI-UX-Pro-Max: 1:1 复刻“报警列表”全局弹窗样式重写 (绕开 append-to-body Scoped 限制) */
+.el-overlay {
+  .bs-alarm-dialog {
+    background: linear-gradient(135deg, rgba(2, 14, 43, 0.94) 0%, rgba(1, 8, 30, 0.98) 100%) !important;
+    border: 1px solid rgba(0, 229, 255, 0.3) !important;
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.35) !important;
+    backdrop-filter: blur(12px) !important;
+    border-radius: 8px !important;
+    padding: 0;
+    .el-dialog__header {
+      margin-right: 0 !important;
+      padding: 20px 24px 10px !important;
+      border-bottom: 1px solid rgba(0, 229, 255, 0.15) !important;
+      position: relative !important;
+    }
+
+    .el-dialog__title {
+      color: #00e5ff !important;
+      text-shadow: 0 0 10px rgba(0, 229, 255, 0.5) !important;
+      font-weight: bold !important;
+      font-size: 18px !important;
+    }
+
+    /* 1:1 复刻截图右上角红圈白叉关闭按钮 */
+    .el-dialog__headerbtn {
+      background-color: rgba(255, 77, 79, 0.15) !important;
+      border: 1px solid rgba(255, 77, 79, 0.4) !important;
+      border-radius: 50% !important;
+      width: 22px !important;
+      height: 22px !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      top: 20px !important;
+      right: 20px !important;
+      transition: all 0.3s cubic-bezier(0.075, 0.82, 0.165, 1) !important;
+      
+      &:hover {
+        background-color: rgba(255, 77, 79, 0.6) !important;
+        border-color: rgba(255, 77, 79, 0.8) !important;
+        transform: scale(1.08);
+        
+        .el-dialog__close {
+          color: #ffffff !important;
+        }
+      }
+      
+      .el-dialog__close {
+        color: rgba(255, 255, 255, 0.85) !important;
+        font-size: 11px !important;
+        font-weight: bold !important;
+        vertical-align: middle !important;
+      }
+    }
+
+    .el-dialog__body {
+      padding: 24px !important;
+    }
+
+    /* 检索栏输入项样式科幻定制 */
+    .alarm-filter-bar {
+      span {
+        color: #7eb8d4 !important;
+      }
+
+      /* 精准适配新版 Select 组件类名，消除下拉框白色突兀背景 */
+      .el-input__wrapper, 
+      .el-select__wrapper {
+        background-color: rgba(2, 14, 43, 0.75) !important;
+        border: 1px solid rgba(0, 229, 255, 0.25) !important;
+        box-shadow: none !important;
+        transition: all 0.3s ease;
+        
+        &:hover {
+          border-color: rgba(0, 229, 255, 0.45) !important;
+        }
+        
+        &.is-focus, &.is-focused {
+          border-color: #00e5ff !important;
+          box-shadow: 0 0 8px rgba(0, 229, 255, 0.3) !important;
+        }
+      }
+
+      .el-input__inner,
+      .el-select__placeholder {
+        color: #fff !important;
+      }
+      
+      .el-select__placeholder.is-transparent {
+        color: rgba(255, 255, 255, 0.3) !important;
+      }
+
+      .el-select__caret {
+        color: #00e5ff !important;
+      }
+
+      /* 1:1 复刻截图蓝底白字【查询】按钮 */
+      .btn-query {
+        background-color: #0284c7 !important; // 深天蓝色底
+        border-color: #0284c7 !important;
+        color: #ffffff !important;
+        font-weight: 500 !important;
+        border-radius: 4px !important;
+        padding: 6px 16px !important;
+        height: 32px !important;
+        transition: all 0.2s ease !important;
+        
+        &:hover {
+          background-color: #0369a1 !important;
+          border-color: #0369a1 !important;
+          box-shadow: 0 0 10px rgba(2, 132, 199, 0.4) !important;
+        }
+      }
+
+      /* 1:1 复刻截图白底灰黑字带有灰色描边的【重置】按钮 */
+      .btn-reset {
+        background-color: #ffffff !important; // 纯白底
+        border: 1px solid #d1d5db !important; // 灰色描边
+        color: #374151 !important; // 灰黑字
+        font-weight: 500 !important;
+        border-radius: 4px !important;
+        padding: 6px 16px !important;
+        height: 32px !important;
+        transition: all 0.2s ease !important;
+        
+        &:hover {
+          background-color: #f3f4f6 !important;
+          border-color: #9ca3af !important;
+          color: #111827 !important;
+        }
+      }
+    }
+
+    /* 表格暗色科幻重写 & 1:1 表头宝蓝背景复刻 & 行彻底背景透化 */
+    .el-table {
+      background-color: rgba(2, 14, 43, 0.4) !important;
+      color: #fff !important;
+      border: none !important; /* 🔮 强力融化最外层生硬的白边框 */
+      
+      /* 🔮 彻底摧毁表格内部的所有 overflow 裁切，让局部渲染的非传送式 Tooltip 自由溢出展示 */
+      overflow: visible !important;
+      
+      &::before, &::after {
+        display: none !important;
+      }
+
+      /* 🔮 物理融化最左侧残留的 patch 亮白竖边线及首列左边框，拒绝任何突兀白线 */
+      .el-table__border-left-patch {
+        display: none !important;
+        background: transparent !important;
+        background-color: transparent !important;
+        width: 0 !important;
+      }
+      
+      .el-table__cell:first-child {
+        border-left: none !important;
+      }
+
+      .el-table__inner-wrapper {
+        background-color: transparent !important;
+        overflow: visible !important;
+        border: none !important; /* 🔮 强力融化内层自带的白框 */
+        &::after {
+          display: none !important;
+        }
+        &::before {
+          display: none !important;
+        }
+      }
+      .el-table__body-wrapper,
+      .el-table__scroll-fluid {
+        background-color: transparent !important;
+        overflow: visible !important;
+      }
+
+      .el-table__cell,
+      .cell {
+        overflow: visible !important;
+      }
+
+      /* 强力击碎底层行内联白色背景，全面透明微透化 */
+      .el-table__row,
+      tr,
+      td.el-table__cell {
+        background-color: transparent !important;
+        background: transparent !important;
+      }
+
+      tr {
+        &:hover > td.el-table__cell {
+          background-color: rgba(0, 229, 255, 0.08) !important;
+        }
+      }
+
+      /* 1:1 复刻深宝蓝底色与白色加粗表头字体 */
+      th.el-table__cell {
+        background-color: #0d2a4e !important; // 深邃的宝蓝底色
+        color: #ffffff !important;
+        border-bottom: 1px solid rgba(0, 229, 255, 0.25) !important;
+        border-right: 1px solid rgba(0, 229, 255, 0.1) !important;
+        font-weight: bold !important;
+        font-size: 14px !important;
+      }
+
+      td.el-table__cell {
+        border-bottom: 1px solid rgba(0, 229, 255, 0.1) !important;
+        border-right: 1px solid rgba(0, 229, 255, 0.1) !important;
+        font-size: 13px !important;
+      }
+
+      /* 表格单行省略截断 */
+      .bs-table-ellipsis {
+        width: 100%;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        white-space: nowrap !important;
+        text-align: center;
+      }
+
+      /* 1:1 状态圆角标签复刻（草绿亮色与亮红色） */
+      .deal-status-tag {
+        display: inline-block !important;
+        padding: 3px 8px !important;
+        border-radius: 4px !important;
+        font-size: 12px !important;
+        font-weight: 500 !important;
+        line-height: 1.2 !important;
+        text-align: center !important;
+        
+        &.is-handled {
+          background-color: #7cb305 !important; // 亮草绿色
+          color: #ffffff !important;
+          box-shadow: 0 0 6px rgba(124, 179, 5, 0.3) !important;
+        }
+        
+        &.is-pending {
+          background-color: #f5222d !important; // 红色
+          color: #ffffff !important;
+          box-shadow: 0 0 6px rgba(245, 34, 45, 0.3) !important;
+        }
+      }
+
+      /* 1:1 亮蓝色“查看”链接按钮复刻 */
+      .btn-action-view {
+        color: #1890ff !important; // 亮蓝色
+        cursor: pointer !important;
+        font-weight: 500 !important;
+        font-size: 13px !important;
+        transition: all 0.2s ease !important;
+        
+        &:hover {
+          color: #40a9ff !important;
+          text-decoration: underline !important;
+        }
+      }
+    }
+
+    /* 分页重写 */
+    .pagination-container {
+      background: transparent !important;
+      padding: 10px 0 0 0 !important;
+
+      .el-pagination {
+        --el-pagination-bg-color: transparent !important;
+        --el-pagination-hover-color: #00e5ff !important;
+        --el-pagination-text-color: #7eb8d4 !important;
+        --el-pagination-button-color: #fff !important;
+        --el-pagination-button-disabled-bg-color: transparent !important;
+
+        /* 将分页自带的下拉框和页码输入框背景完全吞噬 */
+        .el-select__wrapper,
+        .el-input__wrapper {
+          background-color: rgba(2, 18, 50, 0.6) !important;
+          border: 1px solid rgba(0, 229, 255, 0.15) !important;
+          box-shadow: none !important;
+          
+          .el-select__placeholder,
+          .el-input__inner {
+            color: #fff !important;
+          }
+        }
+
+        .btn-prev, .btn-next, .el-pager li {
+          background-color: rgba(2, 18, 50, 0.6) !important;
+          border: 1px solid rgba(0, 229, 255, 0.15) !important;
+          color: #fff !important;
+          border-radius: 4px !important;
+          &.is-active {
+            background-color: #00e5ff !important;
+            color: #000 !important;
+            border-color: #00e5ff !important;
+          }
+          &:hover:not(.is-active) {
+            color: #00e5ff !important;
+            border-color: #00e5ff !important;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* 🔮 UI-UX-Pro-Max: 全局复写 Element Plus 下拉面板，消除大白底突兀感，完美适配大屏暗色美学 */
+body {
+  .el-select__popper.el-popper {
+    background: linear-gradient(135deg, rgba(2, 16, 45, 0.96) 0%, rgba(1, 8, 30, 0.98) 100%) !important;
+    border: 1px solid rgba(0, 229, 255, 0.3) !important;
+    box-shadow: 0 4px 20px rgba(0, 229, 255, 0.2) !important;
+    backdrop-filter: blur(10px) !important;
+    border-radius: 6px !important;
+    
+    /* 调整下拉小箭头背景与描边 */
+    .el-popper__arrow {
+      &::before {
+        background: rgba(2, 16, 45, 0.96) !important;
+        border: 1px solid rgba(0, 229, 255, 0.3) !important;
+      }
+    }
+
+    /* 下拉选项项定制 */
+    .el-select-dropdown__item {
+      color: #7eb8d4 !important;
+      background-color: transparent !important;
+      font-size: 13px !important;
+      height: 34px !important;
+      line-height: 34px !important;
+      transition: all 0.2s ease;
+      
+      /* hover 悬停项 */
+      &.is-hovering, &:hover {
+        background-color: rgba(0, 229, 255, 0.12) !important;
+        color: #ffffff !important;
+      }
+      
+      /* 被选中项 */
+      &.is-selected {
+        color: #00e5ff !important;
+        background-color: rgba(0, 229, 255, 0.22) !important;
+        font-weight: bold !important;
+      }
+    }
+  }
+}
+
+/* 🔮 UI-UX-Pro-Max: 全局重写 Element Plus 表格 Tooltip 样式，限制最大宽度并强制换行，防撑爆遮挡，融入科幻暗蓝美学 */
+body {
+  .el-popper.is-dark {
+    background: linear-gradient(135deg, rgba(2, 16, 45, 0.98) 0%, rgba(1, 8, 30, 0.99) 100%) !important;
+    border: 1px solid rgba(0, 240, 255, 0.55) !important;
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.35) !important;
+    color: #ffffff !important;
+    font-size: 13px !important;
+    max-width: 400px !important; /* 👈 限制最大宽度，拒绝横贯屏幕 */
+    word-break: break-all !important; /* 👈 强制长文本自动折行 */
+    word-wrap: break-word !important; /* 👈 兜底换行 */
+    white-space: normal !important; /* 👈 允许正常换行 */
+    line-height: 1.6 !important;
+    padding: 10px 14px !important;
+    border-radius: 6px !important;
+    z-index: 99999 !important;
+
+    /* 气泡小箭头 */
+    .el-popper__arrow {
+      &::before {
+        background: rgba(2, 16, 45, 0.98) !important;
+        border: 1px solid rgba(0, 240, 255, 0.55) !important;
+      }
+    }
+  }
+}

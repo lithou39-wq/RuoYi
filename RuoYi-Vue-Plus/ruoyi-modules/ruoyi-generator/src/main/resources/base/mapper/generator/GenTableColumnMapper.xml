@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE base.mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-base.mapper.dtd">
+<base.mapper namespace="org.dromara.generator.base.mapper.GenTableColumnMapper">
+
+    <resultMap type="org.dromara.generator.base.domain.GenTableColumn" id="GenTableColumnResult">
+    </resultMap>
+
+</base.mapper>
